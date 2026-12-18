@@ -2,8 +2,8 @@
 // Locket Remote Config Rewrite
 // Endpoint: firebaseremoteconfig.googleapis.com
 // Dùng cho: Loon / Quantumult X / Surge / Shadowrocket
-// Tác giả: duyvinh09 & Lò Hiếu Kỳ
-// Vui lòng khi chia sẽ hoặc lấy về, làm ơn để nguồn giúp mình. Mình cảm ơn
+// Tác giả: Đinh Duy Vinh (@duyvinh09) & Lò Hiếu Kỳ (@noobd3mon)
+// Khi chia sẻ, vui lòng ghi nguồn AppPre và tên cả hai tác giả.
 // ============================================================
 
 var ua = $request.headers["User-Agent"] || $request.headers["user-agent"] || "";
@@ -51,17 +51,21 @@ if (ua.includes("Locket")) {
             profile_banner: true
         }),
         feature_discovery_popup_config: JSON.stringify({
-            tag: "LOCKET GOLD ALL FEATURES",
+            tag: "APPPRE · 323 KHUNG ELINGO",
             tag_gradient: true,
             tag_style: "gold_gradient",
-            title: "Lên Locket Gold rồi đó 😎",
+            title: "Hôm nay bạn chọn khung nào? 📸",
             feature_set: [
                 {
-                    title: "Nhớ follow kênh tiktok @duyvinh.09 ✨",
-                    body: "Một follow của bạn, một niềm vui của mình 💛"
+                    title: "Đinh Duy Vinh & Lò Hiếu Kỳ",
+                    body: "Tụi mình đã chia 323 khung thành 9 chủ đề. Vào bộ lọc camera để chọn khung bạn thích nhé!"
+                },
+                {
+                    title: "Gặp tụi mình ở đây 👋",
+                    body: "Đinh Duy Vinh · TikTok @duyvinh.09\nLò Hiếu Kỳ · GitHub @noobd3mon"
                 }
             ],
-            primary_button_title: "Xong rồi nhé!",
+            primary_button_title: "Đã hiểu 💛",
             campaign: "locket_gold_welcome_v3",
             start_at: "2020-01-01T00:00:00",
             end_at: "2099-12-31T23:59:59",
@@ -883,7 +887,7 @@ if (ua.includes("Locket")) {
                 ]
             },
             {
-                section: "🎨 Decorative by Duy Vinh",
+                section: "🎨 Duy Vinh & Lò Hiếu Kỳ",
                 items: [
                     { overlay_id: "caption:duyvinh09", source: "remote", caption: { background: { colors: ["#B8E7FF", "#A8F5D0", "#DCCBFF"] }, icon: { data: "tortoise.fill", type: "sf_symbol", color: "#183153" }, max_lines: 1, text: "duyvinh09", text_color: "#183153", type: "static_content" } },
                     { overlay_id: "caption:lo_hieu_ky", source: "remote", caption: { background: { colors: ["#B8E7FF", "#A8F5D0", "#DCCBFF"] }, icon: { data: "tortoise.fill", type: "sf_symbol", color: "#183153" }, max_lines: 1, text: "Lò Hiếu Kỳ", text_color: "#183153", type: "static_content" } },

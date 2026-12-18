@@ -1,5 +1,5 @@
 /***********************************************
-> Code by duyvinh09
+> Code by duyvinh09 & Lò Hiếu Kỳ (@noobd3mon)
 ***********************************************/
 var request = $request;
 

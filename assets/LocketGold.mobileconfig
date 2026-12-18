@@ -6,7 +6,7 @@
     <string>Locket Gold 💛</string>
 
     <key>PayloadDescription</key>
-    <string>Hồ sơ cầu hình VIP chặn thu hồi Locket Gold vĩnh viễn.&#10;@duyvinh09</string>
+    <string>Hồ sơ cấu hình Locket Gold · AppPre&#10;Đinh Duy Vinh (@duyvinh09) &amp; Lò Hiếu Kỳ (@noobd3mon)</string>
 
     <key>PayloadIdentifier</key>
     <string>com.duyvinh09.locketgold.profile</string>
@@ -24,7 +24,7 @@
     <integer>1</integer>
 
     <key>PayloadOrganization</key>
-    <string>Đinh Duy Vinh</string>
+    <string>Đinh Duy Vinh &amp; Lò Hiếu Kỳ</string>
 
     <key>PayloadContent</key>
     <array>
@@ -59,7 +59,7 @@
             <string>Locket Gold DNS</string>
 
             <key>PayloadOrganization</key>
-            <string>Đinh Duy Vinh</string>
+            <string>Đinh Duy Vinh &amp; Lò Hiếu Kỳ</string>
 
             <key>PayloadVersion</key>
             <integer>1</integer>

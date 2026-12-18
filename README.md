@@ -1,5 +1,7 @@
 # AppPre
 
+Đồng tác giả · [Đinh Duy Vinh (@duyvinh09)](https://t.me/duyvinh09) và [Lò Hiếu Kỳ (@noobd3mon)](https://github.com/noobd3mon)
+
 Script [Locket_Unlocked.js](js/Locket_Unlocked.js) có 323 khung Elingo thuộc 9 chủ đề.
 
 ## Chọn khung

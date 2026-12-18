@@ -1,4 +1,4 @@
-/* BeautyPlus Crack By duyvinh09
+/* BeautyPlus Crack By duyvinh09 & Lò Hiếu Kỳ (@noobd3mon)
 */
 var objc = JSON.parse($response.body);
 
