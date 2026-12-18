@@ -66,7 +66,7 @@ if (ua.includes("Locket")) {
                 }
             ],
             primary_button_title: "Đã hiểu 💛",
-            campaign: "locket_gold_welcome_v3",
+            campaign: "locket_gold_welcome_v4",
             start_at: "2020-01-01T00:00:00",
             end_at: "2099-12-31T23:59:59",
             use_local_time_zone: true
