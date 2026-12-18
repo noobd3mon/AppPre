@@ -2,7 +2,7 @@
 // Locket Remote Config Rewrite
 // Endpoint: firebaseremoteconfig.googleapis.com
 // Dùng cho: Loon / Quantumult X / Surge / Shadowrocket
-// Tác giả: @duyvinh09
+// Tác giả: duyvinh09 & Lò Hiếu Kỳ
 // Vui lòng khi chia sẽ hoặc lấy về, làm ơn để nguồn giúp mình. Mình cảm ơn
 // ============================================================
 
@@ -58,8 +58,7 @@ if (ua.includes("Locket")) {
             feature_set: [
                 {
                     title: "Nhớ follow kênh tiktok @duyvinh.09 ✨",
-                    body: "Một follow của bạn, một niềm vui của mình 💛",
-                    imageURL: "https://locket.dinhduyvinh.tech/images/feature_discovery.avif"
+                    body: "Một follow của bạn, một niềm vui của mình 💛"
                 }
             ],
             primary_button_title: "Xong rồi nhé!",
@@ -523,87 +522,14 @@ if (ua.includes("Locket")) {
         return { id: "group_elingo_" + key, title: { en: title, vi: title }, filter_ids: filterIds };
     });
 
-    var trendFilters = [
-        makePhotoboothFilter("weekday_depth", "Thứ Sau Chủ Thể", "https://locket.dinhduyvinh.tech/images/weekday_depth.png", ["#243B53", "#FFFFFF"], "Trend", { filterType: "normal", overlay: false, sfSymbol: "calendar" }),
-        makePhotoboothFilter("trend_bang_tin_khan", "Bảng Tin Khẩn", "https://locket.dinhduyvinh.tech/images/trend_bang_tin_khan.png", ["#D62828", "#1D4ED8"], "Khung 1 ảnh", { sfSymbol: "newspaper.fill" }),
-        makePhotoboothFilter("trend_ve_giu_xe", "Vé Gửi Xe", "https://locket.dinhduyvinh.tech/images/trend_ve_giu_xe.png", ["#6F8750", "#CDDAB6"], "Khung 1 ảnh", { sfSymbol: "car.fill" }),
-        makePhotoboothFilter("trend_vo_hoc_sinh", "Vở Học Sinh", "https://locket.dinhduyvinh.tech/images/trend_vo_hoc_sinh.png", ["#D94742", "#E9C85E"], "Khung 1 ảnh", { sfSymbol: "book.closed.fill" }),
-        makePhotoboothFilter("trend_giao_vien_cham_bai", "Giáo Viên Chấm Bài", "https://locket.dinhduyvinh.tech/images/trend_giao_vien_cham_bai.png", ["#C83232", "#F2C7BD"], "Khung 1 ảnh", { sfSymbol: "pencil" }),
-        makePhotoboothFilter("trend_nhiem_vu_hom_nay_la", "Nhiệm Vụ Hôm Nay", "https://locket.dinhduyvinh.tech/images/trend_nhiem_vu_hom_nay_la.png", ["#65846A", "#F0E3CC"], "Khung 1 ảnh", { sfSymbol: "checkmark.square.fill" }),
-        makePhotoboothFilter("trend_hoa_don_di_choi", "Hóa Đơn Đi Chơi", "https://locket.dinhduyvinh.tech/images/trend_hoa_don_di_choi.png", ["#A67C52", "#E5E7EB"], "Khung 1 ảnh", { sfSymbol: "doc.text.fill" }),
-        makePhotoboothFilter("trend_binh_luan_duoc_ghim", "Bình Luận Được Ghim", "https://locket.dinhduyvinh.tech/images/trend_binh_luan_duoc_ghim.png", ["#9CA3AF", "#111827"], "Khung 1 ảnh", { sfSymbol: "pin.fill" }),
-        makePhotoboothFilter("trend_camera_an_ninh", "Camera An Ninh", "https://locket.dinhduyvinh.tech/images/trend_camera_an_ninh.png", ["#374151", "#EF4444"], "Khung 1 ảnh", { sfSymbol: "video.fill" }),
-        makePhotoboothFilter("trend_thong_bao_ngan_hang", "Thông Báo Ngân Hàng", "https://locket.dinhduyvinh.tech/images/trend_thong_bao_ngan_hang.png", ["#16A34A", "#E5E7EB"], "Khung 1 ảnh", { sfSymbol: "creditcard.fill" }),
-        makePhotoboothFilter("trend_chat_nhom_leak", "Chat Nhóm Leak", "https://locket.dinhduyvinh.tech/images/trend_chat_nhom_leak.png", ["#1559E8", "#D5E3FF"], "Khung 1 ảnh", { sfSymbol: "bubble.left.and.bubble.right.fill" }),
-    ];
-    var commentTikTok = [
-        makePhotoboothFilter("cmt_siuu", "Ronaldo SIUUU", "https://locket.dinhduyvinh.tech/images/cmt_siuu.png", ["#344B5B", "#E84B60"], "Trend Comment TikTok", { sfSymbol: "bubble.left.fill" }),
-        makePhotoboothFilter("cmt_binh_luan_minh_tue", "Trend Tíc Tóc", "https://locket.dinhduyvinh.tech/images/cmt_binh_luan_minh_tue.png", ["#557C77", "#D9E4DA"], "Trend Comment TikTok", { sfSymbol: "bubble.left.fill" }),
-        makePhotoboothFilter("cmt_locket", "Locket Việt Nam", "https://locket.dinhduyvinh.tech/images/cmt_locket.png", ["#D99D17", "#F9D766"], "Trend Comment TikTok", { sfSymbol: "bubble.left.fill" }),
-        makePhotoboothFilter("cmt_sontung", "Sơn Tùng MTP", "https://locket.dinhduyvinh.tech/images/cmt_sontung.png", ["#344C47", "#DF5B69"], "Trend Comment TikTok", { sfSymbol: "bubble.left.fill" }),
-        makePhotoboothFilter("cmt_xinh", "Ai Cho Xinh Vậy", "https://locket.dinhduyvinh.tech/images/cmt_xinh.png", ["#F43F5E", "#FB7185"], "Trend Comment TikTok", { sfSymbol: "bubble.left.fill" }),
-        makePhotoboothFilter("cmt_posst", "Tấm Cuối Đáng Đăng", "https://locket.dinhduyvinh.tech/images/cmt_posst.png", ["#EF4444", "#60A5FA"], "Trend Comment TikTok", { sfSymbol: "bubble.left.fill" }),
-        makePhotoboothFilter("cmt_flash", "Flash Đổi Nhân Cách", "https://locket.dinhduyvinh.tech/images/cmt_flash.png", ["#06B6D4", "#EF4444"], "Trend Comment TikTok", { sfSymbol: "bubble.left.fill" }),
-        makePhotoboothFilter("cmt_duanma", "Dự án ma", "https://locket.dinhduyvinh.tech/images/cmt_duanma.png", ["#EF4444", "#60A5FA"], "Trend Comment TikTok", { sfSymbol: "bubble.left.fill" }),
-        makePhotoboothFilter("cmt_dichup", "Chụp 3 Tấm Lựa 3 Tiếng", "https://locket.dinhduyvinh.tech/images/cmt_dichup.png", ["#06B6D4", "#FB7185"], "Trend Comment TikTok", { sfSymbol: "bubble.left.fill" }),
-        makePhotoboothFilter("cmt_chuano", "Đừng Khinh Thường Hoa Chưa Nở", "https://locket.dinhduyvinh.tech/images/cmt_chuano.png", ["#06B6D4", "#EF4444"], "Trend Comment TikTok", { sfSymbol: "bubble.left.fill" }),
-        makePhotoboothFilter("cmt_anhdim", "Bạn Thân Giữ Ảnh Dìm", "https://locket.dinhduyvinh.tech/images/cmt_anhdim.png", ["#EF4444", "#22D3EE"], "Trend Comment TikTok", { sfSymbol: "bubble.left.fill" })
-    ];
-    var CameraFilters = [
-        makePhotoboothFilter("photo_effect_co_dien", "Nâu Cổ Điển", "https://locket.dinhduyvinh.tech/images/photo_effect_co_dien.png", ["#8B5E3C", "#D6B990"], "Camera Filters", { sfSymbol: "camera.filters" }),
-        makePhotoboothFilter("photo_effect_dem_xanh", "Đêm Xanh", "https://locket.dinhduyvinh.tech/images/photo_effect_dem_xanh.png", ["#172554", "#3B82A6"], "Camera Filters", { sfSymbol: "camera.filters" }),
-        makePhotoboothFilter("photo_effect_film", "Film 35mm", "https://locket.dinhduyvinh.tech/images/photo_effect_film.png", ["#777B68", "#E1CFAD"], "Camera Filters", { sfSymbol: "camera.filters" }),
-        makePhotoboothFilter("photo_effect_matte", "Xám Matte", "https://locket.dinhduyvinh.tech/images/photo_effect_matte.png", ["#74706D", "#B7AEA5"], "Camera Filters", { sfSymbol: "camera.filters" }),
-        makePhotoboothFilter("photo_effect_nhat", "Tông Phai", "https://locket.dinhduyvinh.tech/images/photo_effect_nhat.png", ["#B7A99F", "#E7DDD5"], "Camera Filters", { sfSymbol: "camera.filters" }),
-        makePhotoboothFilter("photo_effect_pastel", "Pastel Dịu", "https://locket.dinhduyvinh.tech/images/photo_effect_pastel.png", ["#F2B9CF", "#C7C3F3"], "Camera Filters", { sfSymbol: "camera.filters" }),
-        makePhotoboothFilter("photo_effect_teal_va_cam", "Xanh Teal & Cam", "https://locket.dinhduyvinh.tech/images/photo_effect_teal_va_cam.png", ["#0F766E", "#F59E42"], "Camera Filters", { sfSymbol: "camera.filters" }),
-        makePhotoboothFilter("photo_effect_trang_den", "Trắng Đen", "https://locket.dinhduyvinh.tech/images/photo_effect_trang_den.png", ["#222222", "#E5E5E5"], "Camera Filters", { filterType: "normal", overlay: false, sfSymbol: "camera.filters" }),
-        makePhotoboothFilter("photo_effect_tuong_phan", "Tương Phản Cao", "https://locket.dinhduyvinh.tech/images/photo_effect_tuong_phan.png", ["#292524", "#F5E8D5"], "Camera Filters", { sfSymbol: "camera.filters" }),
-        makePhotoboothFilter("photo_effect_am_ap", "Nắng Ấm", "https://locket.dinhduyvinh.tech/images/photo_effect_am_ap.png", ["#D97745", "#F9C784"], "Camera Filters", { sfSymbol: "camera.filters" }),
-        makePhotoboothFilter("photo_effect_mat_lanh", "Xanh Mát Lạnh", "https://locket.dinhduyvinh.tech/images/photo_effect_mat_lanh.png", ["#4D83A8", "#BCE4EF"], "Camera Filters", { sfSymbol: "camera.filters" }),
-        makePhotoboothFilter("photo_effect_am_mat_ong", "Vàng Mật Ong", "https://locket.dinhduyvinh.tech/images/photo_effect_am_mat_ong.png", ["#B6946F", "#EFDBC2"], "Camera Filters", { sfSymbol: "camera.filters" }),
-        makePhotoboothFilter("photo_effect_blue_hour", "Blue Hour", "https://locket.dinhduyvinh.tech/images/photo_effect_blue_hour.png", ["#616D9E", "#BEC7E8"], "Camera Filters", { sfSymbol: "camera.filters" }),
-        makePhotoboothFilter("photo_effect_film_nau", "Film Nâu", "https://locket.dinhduyvinh.tech/images/photo_effect_film_nau.png", ["#694733", "#BF9470"], "Camera Filters", { sfSymbol: "camera.filters" }),
-        makePhotoboothFilter("photo_effect_hong_milk", "Hồng Sữa", "https://locket.dinhduyvinh.tech/images/photo_effect_hong_milk.png", ["#E9A2B8", "#FCE2E9"], "Camera Filters", { sfSymbol: "camera.filters" }),
-        makePhotoboothFilter("photo_effect_lo_sang_film", "Film Lộ Sáng", "https://locket.dinhduyvinh.tech/images/photo_effect_lo_sang_film.png", ["#E46D45", "#FFD286"], "Camera Filters", { sfSymbol: "camera.filters" }),
-        makePhotoboothFilter("photo_effect_matcha", "Xanh Matcha", "https://locket.dinhduyvinh.tech/images/photo_effect_matcha.png", ["#71854B", "#C6D5A0"], "Camera Filters", { sfSymbol: "camera.filters" }),
-        makePhotoboothFilter("photo_effect_tim_y2k", "Tím Y2K", "https://locket.dinhduyvinh.tech/images/photo_effect_tim_y2k.png", ["#8B5CF6", "#E7B5FF"], "Camera Filters", { sfSymbol: "camera.filters" }),
-        makePhotoboothFilter("photo_effect_xanh_film", "Xanh Film", "https://locket.dinhduyvinh.tech/images/photo_effect_xanh_film.png", ["#50828B", "#B5D9D5"], "Camera Filters", { sfSymbol: "camera.filters" })
-    ];
-    var AIFilters = [
-        makePhotoboothFilter("ai_rose_flower", "Ngậm Hoa Hồng", "https://locket.dinhduyvinh.tech/images/ai_rose_flower.png", ["#E11D48", "#FB7185"], "AI", { filterType: "normal", sfSymbol: "camera.macro", prompt: "Show the person in the photo with the exact same pose and background, but have them with a single rose in their mouth. If no person is present in the input, do not add anything to the output." }),
-        makePhotoboothFilter("ai_shrek_ogre", "Tai Ogre Shrek", "https://locket.dinhduyvinh.tech/images/ai_shrek_ogre.png", ["#6C941D", "#BADA69"], "AI", { filterType: "normal", sfSymbol: "ear", prompt: "Show the person in the photo with the exact same pose and background, but transform them into Shrek with rounded ears, and rustic clothing while preserving the pose. Keep their hairstyle, but make it look natural in the Shrek style." }),
-        makePhotoboothFilter("ai_superhero_cape", "Siêu Anh Hùng", "https://locket.dinhduyvinh.tech/images/ai_superhero_cape.png", ["#BA3036", "#E2B74D"], "AI", { filterType: "normal", sfSymbol: "shield.fill", prompt: "Show the person in the photo with the exact same pose and background, but suit them up like a superhero in a blue and red outfit with a flowing cape while keeping their pose and framing identical." }),
-        makePhotoboothFilter("ai_spooky_ghost", "Bóng Ma Nhỏ", "https://locket.dinhduyvinh.tech/images/ai_spooky_ghost.png", ["#38BDF8", "#818CF8"], "AI", { filterType: "normal", sfSymbol: "moon.stars.fill", prompt: "Show the person in the photo with the exact same pose, expression, and background, but subtly insert a realistic-looking ghost somewhere in the background. If no person is present, do not add any people to the output." }),
-        makePhotoboothFilter("ai_pirate_hat", "Mũ Cướp Biển", "https://locket.dinhduyvinh.tech/images/ai_pirate_hat.png", ["#0F172A", "#E2E8F0"], "AI", { filterType: "normal", sfSymbol: "flag.fill", prompt: "Show the person in the photo with the exact same pose and background, but dress them like a pirate from Pirates of the Caribbean while keeping their pose and facial expression identical." }),
-        makePhotoboothFilter("ai_volcano_lava", "Núi Lửa Dung Nham", "https://locket.dinhduyvinh.tech/images/ai_volcano_lava.png", ["#EA580C", "#EF4444"], "AI", { filterType: "normal", sfSymbol: "flame.fill", prompt: "Show the person in the photo with the exact same pose, background, and facial expression, but replace the ground with molten lava, glowing magma cracks, and volcanic sparks while keeping them rooted to the spot. If no face is present, do not show any people in the output, only ever show people who were in the original input image." }),
-        makePhotoboothFilter("ai_rain_storm", "Mưa Bão Sấm Sét", "https://locket.dinhduyvinh.tech/images/ai_rain_storm.png", ["#3B82F6", "#6366F1"], "AI", { filterType: "normal", sfSymbol: "cloud.bolt.rain.fill", prompt: "Retain the exact pose, facial features, distance, and background from the original image. Dress the subject as a character from the Wuthering Heights movie.\n\nFor Men: Dress them in the Jacob Elordi style with matching hair and outfit.\n\nFor Women: Dress them in the Margot Robbie style: A dramatic, historical-inspired red gown with a high-gloss, lacquered red skirt that is extremely voluminous and structured, forming a full bell shape from the waist down if that part is visible in the initial image. The skirt looks stiff and reflective, almost like polished vinyl. The bodice is corset-style, fitted tightly to the torso in the same glossy red material, with thin shoulder straps, a wide scoop rounded neckline, and the dress cinching the waist and creating a structured, corset-inspired silhouette WITHOUT visible boning, lacing or busks, and featuring a sheer billowing white long puffed sleeve shirt worn underneath with a scooped neckline for the white undershirt peeking out from behind the dress.\n\nConstraints: Do not modify the person's physical features, body shape, or positioning. Keep the framing and background 100% unchanged. If no person is present, return the image unaltered. Do not include Jacob Elordi or Margot Robbie themselves in the output image." }),
-        makePhotoboothFilter("ai_fortnite_llama", "Llama Fortnite", "https://locket.dinhduyvinh.tech/images/ai_fortnite_llama.png", ["#A855F7", "#EC4899"], "AI", { filterType: "normal", sfSymbol: "gamecontroller.fill", prompt: "Show the person in the photo with the exact same pose, expression, and background, but make the entire scene look like it was rendered inside a video game, similar to the style of Fortnite. Show no extra overlays or text on top of the photo. If no person is present, do not add any people to the output." }),
-        makePhotoboothFilter("ai_watercolor_art", "Tranh Màu Nước", "https://locket.dinhduyvinh.tech/images/ai_watercolor_art.png", ["#06B6D4", "#F43F5E"], "AI", { filterType: "normal", sfSymbol: "paintpalette.fill", prompt: "Show the person in the photo with the exact same pose, expression, and background, but render the entire scene as a watercolor painting with flowing brush strokes. If no person is present, do not add any people to the output." }),
-        makePhotoboothFilter("ai_golden_hour", "Nắng Hoàng Hôn", "https://locket.dinhduyvinh.tech/images/ai_golden_hour.png", ["#F59E0B", "#F97316"], "AI", { filterType: "normal", sfSymbol: "sun.max.fill", prompt: "Show the person in the photo with the exact same pose, expression, and background, but make the scene look like it was captured during peak golden hour with warm sunlight and long shadows. If no person is present, do not add any people to the output." }),
-        makePhotoboothFilter("ai_jungle_leaf", "Rừng Nhiệt Đới", "https://locket.dinhduyvinh.tech/images/ai_jungle_leaf.png", ["#16A34A", "#15803D"], "AI", { filterType: "normal", sfSymbol: "leaf.fill", prompt: "Show the person in the photo with the exact same pose, background, and facial expression, but with their background surroundings overgrown with plants in a seamless way. The person and their background should remain in the same positions. If no face is present, do not show any people in the output, only ever show people who were in the original input image." }),
-        makePhotoboothFilter("ai_cute_zombie", "Zombie Chibi", "https://locket.dinhduyvinh.tech/images/ai_cute_zombie.png", ["#10B981", "#8B5CF6"], "AI", { filterType: "normal", sfSymbol: "person.fill", prompt: "Show the person in the photo with the exact same pose and background, but turn them into a zombie while keeping their pose and expression identical." }),
-        makePhotoboothFilter("ai_fireworks", "Pháo Hoa Rực Rỡ", "https://locket.dinhduyvinh.tech/images/ai_fireworks.png", ["#EC4899", "#8B5CF6"], "AI", { filterType: "normal", overlay: false, sfSymbol: "sparkles", prompt: "Show the person in the photo with the exact same pose and background, but fill the scene with fireworks exploding in the night sky and reflecting colorful light onto the subject. Ensure the person is in the exact same pose and positioning within the frame. If no face is present, do not show any people in the output, only ever show people who were in the original input image." }),
-        makePhotoboothFilter("ai_harry_potter", "Phù Thủy Hogwarts", "https://locket.dinhduyvinh.tech/images/ai_harry_potter.png", ["#78482C", "#D3A567"], "AI", { filterType: "normal", overlay: false, sfSymbol: "wand.and.stars", prompt: "Show the person in the photo with the exact same pose and background, but show them as a character from Harry Potter wearing a robe of one of the four houes. Keep the pose and framing identical and do not change the background." }),
-        makePhotoboothFilter("ai_minecraft", "Minecraft 3D", "https://locket.dinhduyvinh.tech/images/ai_minecraft.png", ["#22C55E", "#0EA5E9"], "AI", { filterType: "normal", overlay: false, sfSymbol: "cube.fill", prompt: "Show the person in the photo with the exact same pose, expression, and background, but make everything in the scene look like it was created from Minecraft-style blocks and show people as Minecraft characters. If no person is present, do not add any people to the output." }),
-        makePhotoboothFilter("ai_fire_flame", "Ngọn Lửa Rực Cháy", "https://locket.dinhduyvinh.tech/images/ai_fire_flame.png", ["#F97316", "#EAB308"], "AI", { filterType: "normal", overlay: false, sfSymbol: "flame.fill", prompt: "Show the persons in the photo with the exact same pose and background, but with a dramatic theatrical flame effect appearing just in front of the subject's face, as if they are performing a fantasy fire-breathing act, captured with a modern iPhone camera look.\n\nThe flame should appear as a staged visual effect, suspended in front of the mouth area without showing fire originating from inside the body. Keep the effect believable and cinematic, with a bright yellow-white core, orange and red edges, subtle motion blur, and gentle heat distortion in the nearby air.\n\nAdd a soft warm glow on nearby facial features and clothing, consistent with the flame's position, while preserving the original lighting of the scene. Do not show burns, smoke inhalation, injury, pain, damage, or distress. Do not alter the person's face, expression, identity, or pose.\n\nKeep the background, framing, depth of field, and image quality identical to the original, with the flame effect appearing as a safe staged performance element captured in-camera. Do not change the overall compsition of the photo, do not add new people to the photo, only show each person in the photo one time." }),
-        makePhotoboothFilter("ai_giant_spider", "Nhện Khổng Lồ", "https://locket.dinhduyvinh.tech/images/ai_giant_spider.png", ["#73513B", "#C4A383"], "AI", { filterType: "normal", overlay: false, sfSymbol: "ant.fill", prompt: "Show the person in the photo with the exact same pose, expression, and background, but place a realistic spider perched on them somewhere, such as their shoulder or head. If no person is present, do not add any people to the output." }),
-        makePhotoboothFilter("ai_ocean_underwater", "Thủy Cung Đại Dương", "https://locket.dinhduyvinh.tech/images/ai_ocean_underwater.png", ["#06B6D4", "#3B82F6"], "AI", { filterType: "normal", overlay: false, sfSymbol: "drop.fill", prompt: "Show the person in the photo with the exact same pose, background, and facial expression, but as if them and their surrounding environment was underwater. If no face is present, do not show any people in the output, only ever show people who were in the original input image." }),
-        makePhotoboothFilter("ai_ufo_alien", "UFO & Alien", "https://locket.dinhduyvinh.tech/images/ai_ufo_alien.png", ["#10B981", "#8B5CF6"], "AI", { filterType: "normal", overlay: false, sfSymbol: "sparkles", prompt: "Show the person in the photo with the exact same pose and background, but show a subtle UFO hovering in the sky or an alien somewhere hidden somewhere in the user's background. If no face is present, do not show any people in the output, only ever show people who were in the original input image." }),
-        makePhotoboothFilter("ai_sweet_hearts", "Sweet Hearts", "https://locket.dinhduyvinh.tech/images/ai_sweet_hearts.png", ["#E4B62F", "#FFF0A2"], "AI", { filterType: "cutout", sfSymbol: "sparkles" })
-    ];
-    var filter_groups = [
+    const filter_groups = [
         ...elingoGroups,
-        { id: "group_trend_comment_tiktok", title: { en: "Cư Dân Mạng Nói Gì 💬" }, filter_ids: ["cmt_siuu", "cmt_sontung", "cmt_locket", "cmt_binh_luan_minh_tue", "cmt_xinh", "cmt_posst", "cmt_flash", "cmt_duanma", "cmt_dichup", "cmt_chuano", "cmt_anhdim"] },
-        { id: "group_camera_filters", title: { en: "Camera Filter 🎞️" }, filter_ids: ["photo_effect_co_dien", "photo_effect_dem_xanh", "photo_effect_film", "photo_effect_matte", "photo_effect_nhat", "photo_effect_pastel", "photo_effect_teal_va_cam", "photo_effect_trang_den", "photo_effect_tuong_phan", "photo_effect_am_ap", "photo_effect_mat_lanh", "photo_effect_am_mat_ong", "photo_effect_blue_hour", "photo_effect_film_nau", "photo_effect_hong_milk", "photo_effect_lo_sang_film", "photo_effect_matcha", "photo_effect_tim_y2k", "photo_effect_xanh_film"] },
-        { id: "group_trend", title: { en: "Trend Hot 🔥" }, filter_ids: ["weekday_depth", "trend_bang_tin_khan", "trend_ve_giu_xe", "trend_vo_hoc_sinh", "trend_giao_vien_cham_bai", "trend_nhiem_vu_hom_nay_la", "trend_hoa_don_di_choi", "trend_binh_luan_duoc_ghim", "trend_camera_an_ninh", "trend_thong_bao_ngan_hang", "trend_chat_nhom_leak"] },
-        { id: "group_hot_ai_3d", title: { en: "AI 3D Hot 🔥" }, filter_ids: ["ai_fireworks", "ai_harry_potter", "ai_minecraft", "ai_fire_flame", "ai_giant_spider", "ai_ocean_underwater", "ai_ufo_alien", "ai_sweet_hearts", "ai_volcano_lava", "ai_rain_storm", "ai_fortnite_llama", "ai_watercolor_art", "ai_golden_hour"] },
-        { id: "group_mischief", title: { en: "Hài hước" }, filter_ids: ["okay_wig", "influencer", "looks_maxxing", "toothless", "bye_brows", "ai_spooky_ghost", "ai_cute_zombie"] },
-        { id: "group_appearance", title: { en: "Ngoại hình" }, filter_ids: ["bowling_ball", "blonde_bleached", "beard", "bob_cut", "buns", "tatted", "mohawk", "braces", "bye_brows", "ai_rose_flower", "ai_jungle_leaf"] },
+        { id: "group_mischief", title: { en: "Hài hước" }, filter_ids: ["okay_wig", "influencer", "looks_maxxing", "toothless", "bye_brows"] },
+        { id: "group_appearance", title: { en: "Ngoại hình" }, filter_ids: ["bowling_ball", "blonde_bleached", "beard", "bob_cut", "buns", "tatted", "mohawk", "braces", "bye_brows"] },
         { id: "group_event", title: { en: "Sự kiện" }, filter_ids: ["slimed", "princess", "disco_lights", "cash_money", "happy_birthday"] },
         { id: "group_cute", title: { en: "Dễ thương" }, filter_ids: ["cutesy", "sticker_face", "flower_crown", "love_bug"] },
-        { id: "group_costume", title: { en: "Trang phục" }, filter_ids: ["wedding", "cowboy_cowgirl", "giraffe", "clown", "ai_shrek_ogre", "ai_superhero_cape", "ai_pirate_hat"] },
-        { id: "group_holiday", title: { en: "Ngày lễ" }, filter_ids: ["easter_bunney_cutout", "easter_chick_cutout", "bearded", "leprechaun", "lucky_face", "ai_sweet_hearts", "elf_cutout", "santa_cutout", "frosty"] },
+        { id: "group_costume", title: { en: "Trang phục" }, filter_ids: ["wedding", "cowboy_cowgirl", "giraffe", "clown"] },
+        { id: "group_holiday", title: { en: "Ngày lễ" }, filter_ids: ["easter_bunney_cutout", "easter_chick_cutout", "bearded", "leprechaun", "lucky_face", "elf_cutout", "santa_cutout", "frosty"] },
     ];
     Object.assign(obj.entries, {
         camera: JSON.stringify({
@@ -642,35 +568,8 @@ if (ua.includes("Locket")) {
             // reference_image_attachment_enabled: true,
             sheet_filters: filter_groups,
             filter_groups: filter_groups,
-            picker_filters: [
-                ...elingoFilters.map(filter => filter.id),
-                "cmt_siuu", "cmt_sontung", "cmt_locket", "cmt_binh_luan_minh_tue", "cmt_xinh",
-                "cmt_posst", "cmt_flash", "cmt_duanma", "cmt_dichup", "cmt_chuano",
-                "cmt_anhdim", "photo_effect_co_dien", "photo_effect_dem_xanh", "photo_effect_film", "photo_effect_matte",
-                "photo_effect_nhat", "photo_effect_pastel", "photo_effect_teal_va_cam", "photo_effect_trang_den", "photo_effect_tuong_phan",
-                "photo_effect_am_ap", "photo_effect_mat_lanh", "photo_effect_am_mat_ong", "photo_effect_blue_hour", "photo_effect_film_nau",
-                "photo_effect_hong_milk", "photo_effect_lo_sang_film", "photo_effect_matcha", "photo_effect_tim_y2k", "photo_effect_xanh_film",
-                "weekday_depth", "trend_bang_tin_khan", "trend_ve_giu_xe", "trend_vo_hoc_sinh", "trend_giao_vien_cham_bai",
-                "trend_nhiem_vu_hom_nay_la", "trend_hoa_don_di_choi", "trend_binh_luan_duoc_ghim", "trend_camera_an_ninh", "trend_thong_bao_ngan_hang",
-                "trend_chat_nhom_leak", "ai_fireworks", "ai_harry_potter", "ai_minecraft", "ai_fire_flame",
-                "ai_giant_spider", "ai_ocean_underwater", "ai_ufo_alien", "ai_sweet_hearts", "ai_volcano_lava",
-                "ai_rain_storm", "ai_fortnite_llama", "ai_watercolor_art", "ai_golden_hour", "okay_wig",
-                "influencer", "looks_maxxing", "toothless", "bye_brows", "ai_spooky_ghost",
-                "ai_cute_zombie", "bowling_ball", "blonde_bleached", "beard", "bob_cut",
-                "buns", "tatted", "mohawk", "braces", "ai_rose_flower",
-                "ai_jungle_leaf", "slimed", "princess", "disco_lights", "cash_money",
-                "happy_birthday", "cutesy", "sticker_face", "flower_crown", "love_bug",
-                "wedding", "cowboy_cowgirl", "giraffe", "clown", "ai_shrek_ogre",
-                "ai_superhero_cape", "ai_pirate_hat", "easter_bunney_cutout", "easter_chick_cutout", "bearded",
-                "leprechaun", "lucky_face", "elf_cutout", "santa_cutout", "frosty",
-            ],
-            remote_filters: [
-                ...AIFilters,
-                ...elingoFilters,
-                ...commentTikTok,
-                ...trendFilters,
-                ...CameraFilters,
-            ],
+            picker_filters: [...new Set(filter_groups.flatMap(group => group.filter_ids))],
+            remote_filters: elingoFilters,
             // promo: JSON.stringify({
             //     uid: "us_rollout",
             //     title: { en: "Tạo diện mạo >,<" }
